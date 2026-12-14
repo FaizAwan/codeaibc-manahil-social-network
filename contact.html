@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — Sangat</title>
+<meta name="description" content="Talk to Sangat sales and support. Send us a message and we reply within one business day — onboarding, pricing and migration questions welcome.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://sangat.example/contact.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ContactPage","name":"Contact Sangat"}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="nav container" aria-label="Main">
+  <a class="brand" href="index.html"><svg class="logo" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="2" y="3" width="17" height="13" rx="4" fill="var(--primary)"/><path d="M7 16v4l5-4" fill="var(--primary)"/><circle cx="20" cy="17" r="6" fill="var(--accent)"/><path d="M17.5 17h5M20 14.5v5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg> Sangat</a>
+  <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="navlinks">
+    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="features.html">Features</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html" aria-current="page">Contact Us</a></li>
+    <li><a class="btn btn-ghost" href="login.html">Login</a></li><li><a class="btn btn-primary" href="signup.html">Sign up</a></li>
+  </ul>
+</nav></header>
+<main id="main" class="section container prose">
+  <h1>Contact us</h1>
+  <p class="lead">Questions about pricing, migration or onboarding? Send a message — we reply within one business day.</p>
+  <form id="contact-form" class="card form" novalidate>
+    <div class="field">
+      <label for="c-name">Full name</label>
+      <input id="c-name" name="name" type="text" required minlength="2" autocomplete="name">
+      <p class="field-error" data-err="name" hidden>Please enter your name.</p>
+    </div>
+    <div class="field">
+      <label for="c-email">Email address</label>
+      <input id="c-email" name="email" type="email" required autocomplete="email">
+      <p class="field-error" data-err="email" hidden>Please enter a valid email address.</p>
+    </div>
+    <div class="field">
+      <label for="c-msg">Message</label>
+      <textarea id="c-msg" name="message" rows="5" required minlength="10"></textarea>
+      <p class="field-error" data-err="message" hidden>Please write at least 10 characters.</p>
+    </div>
+    <button class="btn btn-primary" type="submit" id="c-submit">Send message</button>
+    <p id="c-status" role="status" aria-live="polite"></p>
+  </form>
+</main>
+<footer class="site-footer"><div class="container footer-grid">
+  <div><p class="brand">Sangat</p><p>The social networking SaaS built for Pakistani businesses and communities.</p></div>
+  <nav aria-label="Footer"><a href="about.html">About</a><a href="features.html">Features</a><a href="services.html">Services</a><a href="contact.html">Contact</a></nav>
+  <p>© 2025 Sangat. All rights reserved.</p>
+</div></footer>
+<script src="js/ui.js"></script><script src="js/api.js"></script><script src="js/marketing.js"></script>
+</body>
+</html>

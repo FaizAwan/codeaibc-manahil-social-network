@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign up — Sangat</title>
+<meta name="description" content="Create your Sangat tenant and start a 14-day free trial. No credit card required.">
+<meta name="robots" content="noindex, follow">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main" class="auth-wrap">
+  <div class="auth-card card">
+    <a class="brand" href="index.html"><svg class="logo" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="2" y="3" width="17" height="13" rx="4" fill="var(--primary)"/><path d="M7 16v4l5-4" fill="var(--primary)"/><circle cx="20" cy="17" r="6" fill="var(--accent)"/><path d="M17.5 17h5M20 14.5v5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg> Sangat</a>
+    <h1>Create your network</h1>
+    <p class="lead">14-day free trial. No card required.</p>
+    <form id="signup-form" class="form" novalidate>
+      <div class="field"><label for="s-tenant">Community / business name</label><input id="s-tenant" type="text" required minlength="3"></div>
+      <div class="field"><label for="s-name">Your full name</label><input id="s-name" type="text" required></div>
+      <div class="field">
+        <label for="s-username">Username (unique)</label>
+        <input id="s-username" type="text" required minlength="3" maxlength="20" pattern="[a-zA-Z0-9_]+" autocomplete="username" inputmode="latin">
+        <p class="field-error" id="s-username-err" hidden>3–20 characters, letters, numbers and _ only.</p>
+      </div>
+      <div class="field"><label for="s-email">Admin email</label><input id="s-email" type="email" required autocomplete="email"></div>
+      <div class="field"><label for="s-pass">Password (min 8 characters)</label><input id="s-pass" type="password" required minlength="8" autocomplete="new-password"></div>
+      <div class="field"><label for="s-plan">Plan</label>
+        <select id="s-plan"><option value="starter">Starter — PKR 6,000/month (14-day trial first)</option><option value="growth">Growth — PKR 12,000/month (14-day trial first)</option></select>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit" id="s-submit">Start free trial</button>
+      <p id="s-status" class="form-status" role="alert" aria-live="polite"></p>
+    </form>
+    <p class="auth-alt">Already have an account? <a href="login.html">Login</a></p>
+  </div>
+</main>
+<script src="js/ui.js"></script><script src="js/store.js"></script><script src="js/api.js"></script><script src="js/auth-pages.js"></script>
+</body>
+</html>

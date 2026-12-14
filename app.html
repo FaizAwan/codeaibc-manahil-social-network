@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sangat — App</title>
+<meta name="robots" content="noindex, follow">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="skip-link" href="#view">Skip to content</a>
+<header class="topbar">
+  <button class="icon-btn" id="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+  <a class="brand" href="app.html#/feed">Sangat</a>
+  <form class="topbar-search" id="global-search" role="search">
+    <label class="sr-only" for="g-q">Search</label>
+    <input id="g-q" type="search" placeholder="Search people, posts, groups…" autocomplete="off">
+  </form>
+  <button class="icon-btn bell" id="bell-btn" aria-label="Notifications">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+    <span class="badge" id="bell-badge" hidden>0</span>
+  </button>
+  <button class="icon-btn" id="theme-btn" aria-label="Toggle dark mode">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+  </button>
+  <div class="avatar-wrap">
+    <button class="avatar-btn" id="user-btn" aria-haspopup="menu" aria-expanded="false"><img id="top-avatar" src="" alt="" width="36" height="36"></button>
+    <div class="menu" id="user-menu" role="menu" hidden>
+      <button role="menuitem" data-nav="#/profile">My profile</button>
+      <button role="menuitem" data-nav="#/settings">Settings</button>
+      <button role="menuitem" id="logout-btn">Log out</button>
+    </div>
+  </div>
+</header>
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar" aria-label="App navigation"></nav>
+  <div class="sidebar-backdrop" id="sidebar-backdrop" hidden></div>
+  <main class="main-col" id="view" tabindex="-1"></main>
+  <aside class="right-col" id="right-col" aria-label="Contacts and suggestions"></aside>
+</div>
+<div id="modal-root"></div>
+<div id="toast-root" aria-live="polite"></div>
+<script src="js/ui.js"></script><script src="js/store.js"></script><script src="js/api.js"></script>
+<script src="js/app.js"></script><script src="js/social.js"></script><script src="js/messages.js"></script><script src="js/groups.js"></script><script src="js/panel.js"></script>
+</body>
+</html>
