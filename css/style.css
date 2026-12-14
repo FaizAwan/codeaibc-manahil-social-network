@@ -1,19 +1,19 @@
-/* ===== Raabta design tokens & shared styles ===== */
+/* ===== SocialBee design tokens & shared styles ===== */
 :root{
-  --primary:#4f46e5; --primary-600:#4338ca; --accent:#fb7185;
-  --bg:#f7f7fb; --surface:#ffffff; --surface-2:#f1f1f7;
-  --text:#17171f; --muted:#5c5c6b; --border:#e4e4ee;
+  --primary:#0f766e; --primary-600:#115e59; --accent:#f59e0b;
+  --bg:#faf9f5; --surface:#ffffff; --surface-2:#f3f1ea;
+  --text:#1c1917; --muted:#57534e; --border:#e7e3d8;
   --success:#16a34a; --warning:#d97706; --error:#dc2626;
   --radius:14px; --radius-sm:9px;
-  --shadow-1:0 1px 3px rgba(23,23,31,.07),0 4px 16px rgba(23,23,31,.06);
-  --shadow-2:0 8px 30px rgba(23,23,31,.12);
+  --shadow-1:0 1px 3px rgba(28,25,23,.07),0 4px 16px rgba(28,25,23,.06);
+  --shadow-2:0 8px 30px rgba(28,25,23,.12);
   --font-display:"Sora",sans-serif; --font-body:"Inter",sans-serif;
   --space:1rem; --maxw:1160px;
 }
 [data-theme="dark"]{
-  --bg:#101017; --surface:#1a1a24; --surface-2:#22222e;
-  --text:#f0f0f6; --muted:#a2a2b5; --border:#2d2d3c;
-  --primary:#818cf8; --primary-600:#6366f1; --accent:#fb7185;
+  --bg:#14120e; --surface:#1e1c16; --surface-2:#28251d;
+  --text:#f5f2ea; --muted:#a8a294; --border:#37332a;
+  --primary:#2dd4bf; --primary-600:#14b8a6; --accent:#fbbf24;
   --shadow-1:0 1px 3px rgba(0,0,0,.4),0 4px 16px rgba(0,0,0,.3);
   --shadow-2:0 8px 30px rgba(0,0,0,.5);
 }
@@ -69,7 +69,7 @@ ul{padding-left:1.2em}
   .nav-links.open{display:flex}
 }
 /* Hero */
-.hero{padding-block:clamp(3rem,8vw,6rem);background:radial-gradient(1000px 420px at 85% -10%,color-mix(in srgb,var(--primary) 14%,transparent),transparent)}
+.hero{padding-block:clamp(3rem,8vw,6rem);background:radial-gradient(1000px 420px at 85% -10%,color-mix(in srgb,var(--accent) 16%,transparent),transparent)}
 .hero-grid{display:grid;gap:3rem;grid-template-columns:1.1fr .9fr;align-items:center}
 @media (max-width:880px){.hero-grid{grid-template-columns:1fr}}
 .eyebrow{font-weight:600;color:var(--primary);text-transform:uppercase;letter-spacing:.08em;font-size:.8rem}
@@ -116,7 +116,7 @@ ul{padding-left:1.2em}
 .form-status.err{color:var(--error)}
 .prose{max-width:70ch}
 /* Auth pages */
-.auth-wrap{min-height:100vh;display:grid;place-items:center;padding:1.5rem;background:radial-gradient(800px 400px at 80% 0%,color-mix(in srgb,var(--primary) 12%,transparent),transparent)}
+.auth-wrap{min-height:100vh;display:grid;place-items:center;padding:1.5rem;background:radial-gradient(800px 400px at 80% 0%,color-mix(in srgb,var(--accent) 14%,transparent),transparent)}
 .auth-card{width:min(430px,100%);padding:2rem}
 .auth-card h1{font-size:1.6rem;margin-top:1rem}
 .auth-alt{color:var(--muted);font-size:.94rem}
